@@ -1,0 +1,7 @@
+# Build artifacts
+omniverse
+omniverse.exe
+*.exe
+*.o
+*.obj
+*.out
